@@ -1,3 +1,4 @@
+# Добавлена ветка для реализации паттерна Strategy
 from abc import ABC, abstractmethod
 
 # ---------- Strategy: расчёт штрафа за просрочку ----------
